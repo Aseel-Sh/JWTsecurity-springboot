@@ -1,1 +1,15 @@
-spring.application.name=security
+spring:
+  datasource:
+    url: ${URL}
+    username: ${USER}
+    password: ${PASS}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
